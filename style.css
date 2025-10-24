@@ -1,0 +1,140 @@
+body {
+  font-family: "Comic Sans MS", sans-serif;
+  background: radial-gradient(circle at top, #fdf7a7, #fad0c4);
+  text-align: center;
+  height: 100vh;
+  overflow: hidden;
+  margin: 0;
+  color: #333;
+}
+
+.hidden {
+  display: none;
+}
+
+#menu,
+#endScreen {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 40px 50px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.25);
+  animation: fadeIn 0.5s ease;
+  min-width: 280px;
+}
+
+#menu h1,
+#endScreen h2 {
+  margin-bottom: 25px;
+}
+
+.settings {
+  margin-top: 15px;
+  font-size: 18px;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  transition: transform 0.2s ease;
+}
+
+#startBtn,
+#replayBtn {
+  background: #4caf50;
+  color: white;
+  font-size: 22px;
+  padding: 12px 35px;
+  border-radius: 12px;
+  margin-top: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+#startBtn:hover,
+#replayBtn:hover {
+  background: #43a047;
+  transform: scale(1.1);
+}
+
+#game {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  animation: fadeIn 0.4s ease;
+}
+
+#hud {
+  position: absolute;
+  top: 15px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 40px;
+  font-size: 22px;
+  background: rgba(255, 255, 255, 0.6);
+  padding: 10px 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.fruit {
+  position: absolute;
+  cursor: pointer;
+  transition: transform 0.2s;
+  user-select: none;
+}
+
+.fruit:hover {
+  transform: scale(1.1);
+}
+
+.particle {
+  position: absolute;
+  pointer-events: none;
+  z-index: 1000;
+  will-change: transform, opacity;
+}
+
+.animate {
+  animation: pulse 0.3s;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.15);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -60%);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+}
+
+#endScreen span {
+  font-weight: bold;
+  color: #ff6f61;
+}
+
+#endScreen button {
+  margin-top: 25px;
+}
+
+audio {
+  display: none;
+}

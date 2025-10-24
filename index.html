@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>💥 Клікер-гейм</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="menu">
+      <h1>🎮 Клікер-гейм</h1>
+      <button id="startBtn">▶️ Почати гру</button>
+      <div class="settings">
+        <label>
+          <input type="checkbox" id="soundToggle" checked />
+          Увімкнути звук 🔊
+        </label>
+      </div>
+    </div>
+
+    <div id="game" class="hidden">
+      <div id="hud">
+        <p>Очки: <span id="score">0</span></p>
+        <p>Час: <span id="time">20</span> сек</p>
+      </div>
+    </div>
+
+    <div id="endScreen" class="hidden">
+      <h2>Гру завершено! 🎉</h2>
+      <p>Твій результат: <span id="finalScore"></span></p>
+      <p>Найкращий результат: <span id="bestScore"></span></p>
+      <button id="replayBtn">🔁 Грати ще</button>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
